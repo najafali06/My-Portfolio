@@ -1,0 +1,29 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body { font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.6; color: #a1a1aa; background: #0b0c0f; }
+h1, h2, h3, b { color: #f4f4f5; }
+span, a, small { color: #38bdf8; }
+a { text-decoration: none; }
+nav { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; justify-content: space-between; padding: 1rem 6%; background: #0b0c0fee; border-bottom: 1px solid #222329; }
+nav a { color: #d4d4d8; margin-left: 1.2rem; }
+nav a:hover { color: #38bdf8; }
+header { text-align: center; padding: 6rem 1rem 4rem; background: radial-gradient(ellipse at top, #0ea5e933, transparent 65%); }
+h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.15; max-width: 800px; margin: 1rem auto; }
+.badge { display: inline-block; border: 1px solid #38bdf855; border-radius: 30px; padding: .3rem 1rem; color: #7dd3fc; }
+.btn { display: inline-block; margin: 1.5rem .4rem 0; padding: .75rem 1.7rem; border-radius: 8px; border: 1px solid #38bdf8; background: #38bdf8; color: #0b0c0f; font-weight: 600; transition: .2s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 8px 20px #38bdf844; }
+.ghost { background: none; color: #38bdf8; }
+.flow { margin-top: 3rem; letter-spacing: .08em; }
+main { max-width: 1050px; margin: auto; padding: 0 1.2rem; }
+section { padding-top: 4rem; }
+small { letter-spacing: .2em; }
+h2 { font-size: 2rem; margin-bottom: 1.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.2rem; }
+.card { background: #15161b; border: 1px solid #26272e; border-radius: 16px; padding: 1.6rem; transition: .25s; }
+.card:hover { transform: translateY(-6px); border-color: #38bdf8; box-shadow: 0 12px 30px #38bdf822; }
+.icon { display: block; font-size: 2rem; margin-bottom: .6rem; }
+ul { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin-top: 1rem; }
+li { font-size: .85rem; padding: .2rem .7rem; border-radius: 6px; background: #0ea5e91a; color: #7dd3fc; }
+footer { text-align: center; margin-top: 5rem; padding: 4rem 1rem; border-top: 1px solid #222329; }
+footer p { margin-bottom: 1rem; }
+.social { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-top: 1.5rem; }
