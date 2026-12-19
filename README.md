@@ -11,7 +11,7 @@ docker run -d --name my-portfolio -p 8080:80 portfolio
 Open http://localhost:8080
 
 ## Live site
-https://najafali06.github.io/portfolio/
+https://najafali06.github.io/My-Portfolio/
 
 ## Files
 - `index.html` - page content
