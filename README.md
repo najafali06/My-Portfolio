@@ -17,3 +17,5 @@ https://najafali06.github.io/My-Portfolio/
 - `index.html` - page content
 - `style.css` - styling
 - `Dockerfile` - nginx image that serves the site
+
+Built for the Operating Systems Lab open-ended project.
